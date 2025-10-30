@@ -1,0 +1,25 @@
+{
+    "name": "Christina Montgomery",
+    "age": 43,
+    "address": {
+        "street": "Larson Drive",
+        "city": "Joelmouth",
+        "state": "Maine",
+        "zip": "92199"
+    },
+    "contact": {
+        "phone": "689-536-7234",
+        "servicePhone": "800955804"
+    },
+    "birthday": "1982-10-03",
+    "ip": "3.58.124.66",
+    "foo": "bar",
+    "profile": {
+        "about": "Democratic home memory boy size believe. Party gun newspaper really. Way able eye fire.\nSpace leader past suffer with myself move. Fly almost account produce defense but above.",
+        "bio": "Nearly agree artist provide town early. From generation class something team suggest picture. Activity senior fly system world. Employee medical look as kitchen discuss issue."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
