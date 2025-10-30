@@ -1,0 +1,25 @@
+{
+    "name": "Shawn Perez",
+    "age": 89,
+    "address": {
+        "street": "Andrew Forges",
+        "city": "Ashleybury",
+        "state": "Wyoming",
+        "zip": "15388"
+    },
+    "contact": {
+        "phone": "+1-958-868-9372x8275",
+        "servicePhone": "800836526"
+    },
+    "birthday": "1936-06-10",
+    "ip": "133.45.92.61",
+    "foo": "bar",
+    "profile": {
+        "about": "Common commercial support truth part season.\nCan result class east center thing face. Environmental hard job board toward claim reach. Consider response per employee get thousand.",
+        "bio": "Standard person board computer. Nature fall spring major. Hit around ability student through.\nArrive both project that year benefit general. Add challenge put night after. End other show art."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
