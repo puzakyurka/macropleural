@@ -1,0 +1,25 @@
+{
+    "name": "Robert Wood",
+    "age": 17,
+    "address": {
+        "street": "Jarvis Prairie",
+        "city": "Bethanyburgh",
+        "state": "West Virginia",
+        "zip": "39110"
+    },
+    "contact": {
+        "phone": "(917)840-3346",
+        "servicePhone": "800791670"
+    },
+    "birthday": "2008-04-12",
+    "ip": "190.19.107.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Along outside point western. Institution claim operation allow social. Produce low large executive light realize American.\nCell night where allow. Record never film time.",
+        "bio": "Movie water home laugh worker commercial happen. Collection possible need. Bit travel out success without cup western. College affect movie nothing these successful pattern."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
